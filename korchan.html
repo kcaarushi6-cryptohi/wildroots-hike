@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korchan Ridge Trek - WildRoots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="inner-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('images/hike1.jpg'); background-size: cover; background-position: center; min-height: 55vh; display: flex; flex-direction: column; justify-content: space-between;">
+        
+        <header style="padding: 10px 40px;">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="WildRoots Hike Logo" style="height: 80px;">
+                </a>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    Menu 
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+               <ul class="menu-dropdown" id="dropdownMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="trails.html">Trails</a></li>
+    <li><a href="gear.html">Gear Guide</a></li>
+    <li><a href="committee.html">Committee Member</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="join.html">Join Us</a></li>
+</ul>
+            </div>
+        </header>
+
+        <div class="hero" style="padding: 0px 20px 60px 20px; text-align: center;">
+            <h1 style="margin-bottom: 5px; font-size: 3rem; text-shadow: 2px 2px 10px rgba(0,0,0,0.7);">Korchan Trek</h1>
+            <p style="font-size: 1.2rem; text-shadow: 1px 1px 6px rgba(0,0,0,0.6);">An amazing high elevation ridge trail with pristine mountain overlooks.</p>
+        </div>
+    </div>
+
+    <main style="max-width: 1200px; margin: 40px auto; padding: 0 20px; box-sizing: border-box;">
+        
+        <div class="features" style="padding: 0; gap: 20px;">
+            <div class="card">
+                <h3>Trail Specs</h3>
+                <p><strong>Difficulty:</strong> Moderate-Hard<br><strong>Time:</strong> 7-9 hours<br><strong>Best Season:</strong> Autumn & Spring</p>
+            </div>
+            <div class="card">
+                <h3>Highlights</h3>
+                <p>Witness beautiful views of mountain landscapes and camp directly beneath starry horizons on safe flat pastures.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+    <h3>WildRoots Hub</h3>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="gear.html">Gear Guide</a></li>
+        <li><a href="committee.html">Committee Member</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+</div>
+            </div>
+            <div class="footer-column">
+                <h3>Explore Trails</h3>
+                <ul>
+                    <li><a href="korchan.html">Korchan Trek</a></li>
+                    <li><a href="raniban.html">Raniban Trail</a></li>
+                    <li><a href="safety.html">Safety Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Gear Guides</h3>
+                <ul>
+                    <li><a href="boots.html">Hiking Boots</a></li>
+                    <li><a href="backpacks.html">Backpacks</a></li>
+                    <li><a href="tents.html">Tents & Shelter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WildRoots Eco-Hike Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("dropdownMenu");
+            menu.classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle') && !event.target.closest('.menu-toggle')) {
+                var dropdowns = document.getElementsByClassName("menu-dropdown");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tents & Shelter Guide - WildRoots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="inner-header">
+        <header>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="WildRoots Hike Logo">
+                </a>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    Menu 
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                <ul class="menu-dropdown" id="dropdownMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="trails.html">Trails</a></li>
+    <li><a href="gear.html">Gear Guide</a></li>
+    <li><a href="committee.html">Committee Member</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="join.html">Join Us</a></li>
+</ul>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h1>Tents & Shelter</h1>
+            <p>Our top reviews on lightweight tents and wilderness weather protectors.</p>
+        </div>
+    </div>
+
+    <main class="features">
+        <div class="card">
+            <h3>Weather Resilience</h3>
+            <p>Choose double-wall polyester or nylon structures to withstand severe wind gusts on peaks.</p>
+        </div>
+        <div class="card">
+            <h3>Setting Up Camps</h3>
+            <p>Never pitch a tent directly in depressions. Always search for flat, dry terrain with tree protections nearby.</p>
+        </div>
+    </main>
+
+   <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+    <h3>WildRoots Hub</h3>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="gear.html">Gear Guide</a></li>
+        <li><a href="committee.html">Committee Member</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+</div>
+            <div class="footer-column">
+                <h3>Explore Trails</h3>
+                <ul>
+                    <li><a href="korchan.html">Korchan Trek</a></li>
+                    <li><a href="raniban.html">Raniban Forest Hike</a></li>
+                    <li><a href="safety.html">Safety Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Gear Guides</h3>
+                <ul>
+                    <li><a href="boots.html">Hiking Boots</a></li>
+                    <li><a href="backpacks.html">Backpacks</a></li>
+                    <li><a href="tents.html">Tents & Shelter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">ig</a>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WildRoots Eco-Hike Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("dropdownMenu");
+            menu.classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle') && !event.target.closest('.menu-toggle')) {
+                var dropdowns = document.getElementsByClassName("menu-dropdown");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

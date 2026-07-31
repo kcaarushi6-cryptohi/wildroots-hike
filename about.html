@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - WildRoots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="inner-header">
+        <header>
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="WildRoots Hike Logo">
+                </a>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    Menu 
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                <ul class="menu-dropdown" id="dropdownMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="trails.html">Trails</a></li>
+    <li><a href="gear.html">Gear Guide</a></li>
+    <li><a href="committee.html">Committee Member</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="join.html">Join Us</a></li>
+</ul>
+            </div>
+        </header>
+
+        <div class="hero">
+            <h1>About WildRoots Hub</h1>
+            <p>Our story, our values, and why we believe in sustainable nature exploration.</p>
+        </div>
+    </div>
+
+    <main style="max-width: 1000px; margin: 40px auto; padding: 0 20px; box-sizing: border-box;">
+    <div class="card" style="line-height: 1.8; padding: 40px;">
+        <h2 style="color: #8fa89b; margin-top: 0; font-size: 2rem; margin-bottom: 20px;">About WildRoots</h2>
+        <p style="font-size: 1.1rem; opacity: 0.95; text-align: justify; margin-bottom: 0;">
+            <strong>WildRoots Eco-Hike Hub</strong> WildRoots Eco-Hike Hub is the official student-led hiking and trekking community of the Infomax College of IT and Management. Born out of a shared passion for adventure, nature conservation, and personal leadership, our club bridges the gap between rigorous academic life and the refreshing, wild beauty of Nepal's natural trails. We believe that true learning extends far beyond the confines of a computer lab or a classroom; it is found when navigating scenic ridges, exploring lush forest canopies, and standing together atop majestic mountain peaks. By organizing structured, safe, and eco-friendly outdoor expeditions, we provide students and faculty alike with unique opportunities to foster teamwork, build mental resilience, and develop lifelong friendships. As future IT and management professionals, we are committed to sustainable tourism, ensuring that every trek we lead respects local communities, preserves delicate ecosystems, and instills a deep sense of environmental responsibility in our members. Join us as we step away from our screens, lace up our boots, and write our own stories of adventure, one trail at a time.
+        </p>
+    </div>
+</main>
+
+<footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+    <h3>WildRoots Hub</h3>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="gear.html">Gear Guide</a></li>
+        <li><a href="committee.html">Committee Member</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+</div>
+            <div class="footer-column">
+                <h3>Explore Trails</h3>
+                <ul>
+                    <li><a href="korchan.html">Korchan Trek</a></li>
+                    <li><a href="raniban.html">Raniban Trail</a></li>
+                    <li><a href="safety.html">Safety Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Gear Guides</h3>
+                <ul>
+                    <li><a href="boots.html">Hiking Boots</a></li>
+                    <li><a href="backpacks.html">Backpacks</a></li>
+                    <li><a href="tents.html">Tents & Shelter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WildRoots Eco-Hike Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("dropdownMenu");
+            menu.classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle') && !event.target.closest('.menu-toggle')) {
+                var dropdowns = document.getElementsByClassName("menu-dropdown");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

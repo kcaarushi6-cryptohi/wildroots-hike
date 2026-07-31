@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us - WildRoots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="inner-header">
+        <header style="padding: 10px 40px;">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="WildRoots Hike Logo" style="height: 80px;">
+                </a>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    Menu 
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                <ul class="menu-dropdown" id="dropdownMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="trails.html">Trails</a></li>
+    <li><a href="gear.html">Gear Guide</a></li>
+    <li><a href="committee.html">Committee Member</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="join.html">Join Us</a></li>
+</ul>
+            </div>
+        </header>
+
+        <div class="hero" style="padding: 10px 20px 30px 20px;">
+            <h1 style="margin-bottom: 5px;">Join Our Next Adventure</h1>
+            <p>Ready to hit the trails? Fill out the registration form below.</p>
+        </div>
+    </div>
+
+    <!-- Main Content Form Box -->
+    <main style="max-width: 700px; margin: 40px auto; padding: 0 20px; box-sizing: border-box;">
+        
+        <div class="card" style="padding: 40px; box-sizing: border-box; background-color: #1e352f; border-radius: 8px;">
+            <h2 style="color: #8fa89b; margin-top: 0; margin-bottom: 30px; font-size: 1.8rem; text-align: center;">Registration Form</h2>
+            
+            <form onsubmit="handleJoinSubmit(event)" style="display: flex; flex-direction: column; gap: 20px; color: #fff;">
+                
+                <!-- Your Name -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Your Name:</label>
+                    <input type="text" required style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Email Address:</label>
+                    <input type="email" required style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                </div>
+
+                <!-- Semester -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Are you a college student or an outsider?</label>
+                    <select id="studentStatus" onchange="handleStatusChange()" required style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                        <option value="" disabled selected>Select your status</option>
+                        <option value="student">College Student</option>
+                        <option value="outsider">Outsider</option>
+                    </select>
+                </div>
+
+                <div id="collegeSelectContainer" style="display: none;">
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Select your college:</label>
+                    <select id="collegeName" onchange="handleCollegeChange()" style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                        <option value="" disabled selected>Choose your college</option>
+                        <option value="infomax">Infomax</option>
+                        <option value="soch">Soch</option>
+                    </select>
+                </div>
+
+                <div id="semesterTickContainer" style="display: none;">
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Select your current semester:</label>
+                    <div id="checkboxGrid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; padding: 5px; color: #fff;">
+                        </div>
+                </div>
+
+                <!-- Which Trek/Hike -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">In which trek/hike do you wanna go?</label>
+                    <select required style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                        <option value="" disabled selected>Choose a destination</option>
+                        <option value="Korchan Dada">Korchan Dada Trek</option>
+                        <option value="Raniban Trail">Raniban Forest Hike</option>
+                        <option value="Other">Other Scenic Trails</option>
+                    </select>
+                </div>
+
+                <!-- Which Season -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Which season would you like to travel?</label>
+                    <select required style="width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; background-color: #fff; color: #000;">
+                        <option value="" disabled selected>Select a preferred season</option>
+                        <option value="Spring">Spring (March - May)</option>
+                        <option value="Autumn">Autumn (September - November)</option>
+                        <option value="Winter">Winter (December - February)</option>
+                        <option value="Summer/Monsoon">Summer / Monsoon (June - August)</option>
+                    </select>
+                </div>
+
+                <!-- Equipment Requirements -->
+                <div>
+                    <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #cbd5e1;">Gear Requirement:</label>
+                    <div style="display: flex; flex-direction: column; gap: 10px; padding-left: 5px;">
+                        <label style="font-weight: normal; cursor: pointer;">
+                            <input type="radio" name="equipment" value="own" required style="margin-right: 10px;"> I have my own equipment
+                        </label>
+                        <label style="font-weight: normal; cursor: pointer;">
+                            <input type="radio" name="equipment" value="provide" style="margin-right: 10px;"> WildRoots needs to provide me equipment
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" style="background-color: #8fa89b; color: #1e352f; border: none; padding: 14px; font-weight: bold; border-radius: 4px; cursor: pointer; transition: background 0.2s; font-size: 1rem; margin-top: 10px;">Submit Registration</button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+    <h3>WildRoots Hub</h3>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="gear.html">Gear Guide</a></li>
+        <li><a href="committee.html">Committee Member</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+</div>
+            </div>
+            <div class="footer-column">
+                <h3>Explore Trails</h3>
+                <ul>
+                    <li><a href="korchan.html">Korchan Trek</a></li>
+                    <li><a href="raniban.html">Raniban Trail</a></li>
+                    <li><a href="safety.html">Safety Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Gear Guides</h3>
+                <ul>
+                    <li><a href="boots.html">Hiking Boots</a></li>
+                    <li><a href="backpacks.html">Backpacks</a></li>
+                    <li><a href="tents.html">Tents & Shelter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WildRoots Eco-Hike Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("dropdownMenu");
+            menu.classList.toggle("show");
+        }
+        // Show or hide the college options based on student status
+        function handleStatusChange() {
+            var status = document.getElementById("studentStatus").value;
+            var collegeContainer = document.getElementById("collegeSelectContainer");
+            var semesterContainer = document.getElementById("semesterTickContainer");
+            
+            if (status === "student") {
+                collegeContainer.style.display = "block";
+                document.getElementById("collegeName").required = true;
+            } else {
+                // If they are an outsider, hide everything underneath cleanly
+                collegeContainer.style.display = "none";
+                semesterContainer.style.display = "none";
+                document.getElementById("collegeName").required = false;
+                document.getElementById("collegeName").value = "";
+                document.getElementById("checkboxGrid").innerHTML = "";
+            }
+        }
+
+        // Dynamically build 1-6 or 1-8 checkbox options
+        function handleCollegeChange() {
+            var college = document.getElementById("collegeName").value;
+            var semesterContainer = document.getElementById("semesterTickContainer");
+            var checkboxGrid = document.getElementById("checkboxGrid");
+            
+            // Reset grid layout content
+            checkboxGrid.innerHTML = "";
+            semesterContainer.style.display = "block";
+            
+            // Set limit: Infomax gets 6, Soch gets 8 semesters
+            var totalSemesters = (college === "infomax") ? 6 : 8;
+            
+            for (var i = 1; i <= totalSemesters; i++) {
+                var label = document.createElement("label");
+                label.style.fontWeight = "normal";
+                label.style.cursor = "pointer";
+                label.style.display = "flex";
+                label.style.alignItems = "center";
+                label.style.gap = "8px";
+                
+                // Create the tick checkbox
+                var checkbox = document.createElement("input");
+                checkbox.type = "checkbox";
+                checkbox.name = "semesters";
+                checkbox.value = i + " Semester";
+                
+                label.appendChild(checkbox);
+                label.appendChild(document.createTextNode(i + " Sem"));
+                checkboxGrid.appendChild(label);
+            }
+        }
+        
+        // Form submission pop-up message
+        function handleJoinSubmit(event) {
+            event.preventDefault(); // Prevents the page from reloading weirdly
+            alert("Thank you for joining us!");
+            event.target.reset(); // Clears out the form answers after submitting
+        }
+
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle') && !event.target.closest('.menu-toggle')) {
+                var dropdowns = document.getElementsByClassName("menu-dropdown");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

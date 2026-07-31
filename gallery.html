@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - WildRoots</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .gallery-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            background-color: #1e352f;
+            aspect-ratio: 4 / 3; /* Standard landscape ratio */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+    
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="inner-header">
+        <header style="padding: 10px 40px;">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="WildRoots Hike Logo" style="height: 80px;">
+                </a>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    Menu 
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+               <ul class="menu-dropdown" id="dropdownMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="trails.html">Trails</a></li>
+    <li><a href="gear.html">Gear Guide</a></li>
+    <li><a href="committee.html">Committee Member</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="join.html">Join Us</a></li>
+</ul>
+            </div>
+        </header>
+
+        <div class="hero" style="padding: 10px 20px 30px 20px;">
+            <h1 style="margin-bottom: 5px;">Our Gallery</h1>
+            <p>Memories and moments captured on the wild trails.</p>
+        </div>
+    </div>
+
+    <main class="gallery-container">
+        <div class="gallery-grid">
+            
+            <div class="gallery-item"><img src="images/hike0.jpg" alt="Trail Memory 0"></div>
+            <div class="gallery-item"><img src="images/hike1.jpg" alt="Trail Memory 1"></div>
+            <div class="gallery-item"><img src="images/hike2.jpg" alt="Trail Memory 2"></div>
+            <div class="gallery-item"><img src="images/hike3.jpg" alt="Trail Memory 3"></div>
+            <div class="gallery-item"><img src="images/hike4.jpg" alt="Trail Memory 4"></div>
+            <div class="gallery-item"><img src="images/hike5.jpg" alt="Trail Memory 5"></div>
+            <div class="gallery-item"><img src="images/hike6.jpg" alt="Trail Memory 6"></div>
+            <div class="gallery-item"><img src="images/hike7.jpg" alt="Trail Memory 7"></div>
+            <div class="gallery-item"><img src="images/hike8.jpg" alt="Trail Memory 8"></div>
+            <div class="gallery-item"><img src="images/hike9.jpg" alt="Trail Memory 9"></div>
+            <div class="gallery-item"><img src="images/hike10.jpg" alt="Trail Memory 10"></div>
+            <div class="gallery-item"><img src="images/hike11.jpg" alt="Trail Memory 11"></div>
+            <div class="gallery-item"><img src="images/hike12.jpg" alt="Trail Memory 12"></div>
+            <div class="gallery-item"><img src="images/hike13.jpg" alt="Trail Memory 13"></div>
+            <div class="gallery-item"><img src="images/hike14.jpg" alt="Trail Memory 14"></div>
+            <div class="gallery-item"><img src="images/hike15.jpg" alt="Trail Memory 15"></div>
+            <div class="gallery-item"><img src="images/hike16.jpg" alt="Trail Memory 16"></div>
+            <div class="gallery-item"><img src="images/hike17.jpg" alt="Trail Memory 17"></div>
+            <div class="gallery-item"><img src="images/hike18.jpg" alt="Trail Memory 18"></div>
+            <div class="gallery-item"><img src="images/hike19.jpg" alt="Trail Memory 19"></div>
+            <div class="gallery-item"><img src="images/hike20.jpg" alt="Trail Memory 20"></div>
+            <div class="gallery-item"><img src="images/hike21.jpg" alt="Trail Memory 21"></div>
+            <div class="gallery-item"><img src="images/hike22.jpg" alt="Trail Memory 22"></div>
+            <div class="gallery-item"><img src="images/hike23.jpg" alt="Trail Memory 23"></div>
+            <div class="gallery-item"><img src="images/hike24.jpg" alt="Trail Memory 24"></div>
+
+        </div>
+    </main>
+
+    <!-- Consistent Footer with 2 social icons -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+    <h3>WildRoots Hub</h3>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="trails.html">Trails</a></li>
+        <li><a href="gear.html">Gear Guide</a></li>
+        <li><a href="committee.html">Committee Member</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="join.html">Join Us</a></li>
+    </ul>
+</div>
+            <div class="footer-column">
+                <h3>Explore Trails</h3>
+                <ul>
+                    <li><a href="korchan.html">Korchan Trek</a></li>
+                    <li><a href="raniban.html">Raniban Trail</a></li>
+                    <li><a href="safety.html">Safety Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Gear Guides</h3>
+                <ul>
+                    <li><a href="boots.html">Hiking Boots</a></li>
+                    <li><a href="backpacks.html">Backpacks</a></li>
+                    <li><a href="tents.html">Tents & Shelter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WildRoots Eco-Hike Hub. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Refund Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("dropdownMenu");
+            menu.classList.toggle("show");
+        }
+        window.onclick = function(event) {
+            if (!event.target.matches('.menu-toggle') && !event.target.closest('.menu-toggle')) {
+                var dropdowns = document.getElementsByClassName("menu-dropdown");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
